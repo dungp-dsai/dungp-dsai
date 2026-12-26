@@ -7,4 +7,4 @@ I love to build AI systems. Explore my repositories to see what I'm working on.
 
 ## Find me
 
-[Website](https://dungpham.io) · [GitHub repositories](https://github.com/dungp-dsai?tab=repositories)
+[Website](https://dungpham.io) · [Linkedin](https://www.linkedin.com/in/dungp-dsai/)
